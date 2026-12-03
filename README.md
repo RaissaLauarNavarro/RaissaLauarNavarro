@@ -1,8 +1,29 @@
+# Oii, eu sou a Raissa!
+
+Estudante de **Ciência da Computação na UFMG**, fã de programação desde os 12 anos. Gosto de usar tecnologia para criar soluções com impacto em **meio ambiente, saúde, inclusão e educação**.
+
+### Com o que trabalho
+- 🌎 **Pesquisadora no Centro de Sensoriamento Remoto da UFMG**: foco em automatização de processos, aprendizado de máquina e desenvolvimento mobile.
+- 🚀 **Estágio de inovação no BHTEC** (Parque Tecnológico de BH): acompanho empresas residentes, desenho fluxos de trabalho e dou consultoria no sistema de inovação
+
+### O que eu faço
+- 🎮 Projetos de jogos, apps, sites e robótica, com prêmios em concursos de tecnologia
+- 🌍 Co-fundadora da **Pacar School**, ONG que ensina programação a adolescentes na Zâmbia desde 2019
+- 👩‍🏫 Ex-instrutora de programação para crianças e adolescentes; ministro treinamentos e palestras
+- 🇮🇹 Participante do Fórum Economia de Francisco (desde 2019), no eixo "negócios em transição"
+
+### O que mais faz parte de mim
+Faixa preta de Taekwondo 🥋 · Aquarela 🎨 · Guitarra 🎸 · Corrida 🏃‍♀️ · Inglês, Italiano, Espanhol e Libras 🗣️
+
+
+
+
 <div><p align="center">
 <img align="center" height="180em" src="https://github-readme-stats.vercel.app/api?username=RaissaLauarNavarro&show_icons=true&theme=radical&count_private=true&bg_color=00000000&hide_border=true"/>
 <img align="center" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaissaLauarNavarro&theme=radical&bg_color=00000000&layout=compact&langs_count=168&hide_border=true"/>
 <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=RaissaLauarNavarro&theme=radical&hide_border=true&background=EB545400&locale=pt_BR" alt="RaissaLauarNavarro" /></p>
 </div>
+
 
 <div style="display: inline_block">
 <p align="center">
